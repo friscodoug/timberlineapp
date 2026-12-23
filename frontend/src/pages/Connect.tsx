@@ -1,5 +1,5 @@
 import React from 'react';
-import { Camera, Instagram, Facebook, AtSign } from 'lucide-react';
+import { Camera, Compass, Instagram, Facebook, AtSign } from 'lucide-react';
 import BackButton from '../components/BackButton';
 import Card from '../components/Card';
 import { COLORS, CONTACT, BRAND } from '../config/brand.config';
@@ -35,6 +35,14 @@ export default function Connect() {
           >
             <Facebook size={28} color="white" />
             <span>Facebook</span>
+          </button>
+
+          <button
+            className="social-btn explore"
+            onClick={() => window.open('https://explorehochatownok.com/', '_blank')}
+          >
+            <Compass size={28} color="white" />
+            <span>ExploreHochatownOK.com</span>
           </button>
         </div>
 
