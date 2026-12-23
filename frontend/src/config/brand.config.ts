@@ -102,11 +102,11 @@ export const CONTACT = {
   phone: '580-257-8371',
   email: 'doug@timberlinestays.com',
   
-  // Social media (using Hibernation Hollow for now)
-  instagram: 'https://www.instagram.com/hibernationhollowcabins/',
-  instagramHandle: '@hibernationhollowcabins',
-  facebook: 'https://www.facebook.com/hibernationhollowcabins/',
-  facebookName: 'Hibernation Hollow Cabins',
+  // Social media
+  instagram: 'https://www.instagram.com/timberlinestays/',
+  instagramHandle: '@timberlinestays',
+  facebook: 'https://www.facebook.com/profile.php?id=61589660154601',
+  facebookName: 'Timberline Stays LLC',
   
   // Website
   website: 'https://www.timberlinestays.com',
